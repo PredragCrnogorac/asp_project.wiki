@@ -9,6 +9,7 @@ One is REST API for rent a car company that provides various things such as
 - Email system with singleton.
 - Swagger documentation.
 - Code is written by following SOLID principles.
+
 Other is basic MVC that provides CRUD operations for two entities, users and vehicles.
 
 
