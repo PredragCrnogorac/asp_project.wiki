@@ -1,6 +1,6 @@
 Welcome to the asp_project wiki!
 
-This solution contains two projects made in ASP .NET
+This project contains two main projects.
 One is REST API for rent a car company that provides various things such as
 - Code First approach to DB implementation.
 - Authorization system using encryption.
