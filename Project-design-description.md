@@ -51,6 +51,7 @@ Project is separated in 5 sub projects.
 		TResult Execute(TRequest request);
 
 	}
+
    Command that implements our interface and that get instanced by dependency injection:
 
    public class EFGetRentsCommand : BaseEFCommand, IGetRentsCommand
@@ -71,6 +72,7 @@ Project is separated in 5 sub projects.
 
 
    Usage of email in our commands.
+
    public class EFInsertRentCommand : BaseEFCommand, IInsertRentCommand
 	{
 		readonly IEmailSender _emailSender;
@@ -91,6 +93,7 @@ Project is separated in 5 sub projects.
 		_emailSender.Send();
 
                 //… some code
+
    In our project email is sent when new Rent is made, to inform customer that his reservation is made. When vehicle is
    picked up and when it's returned, customer is informed about it via email also.
    
