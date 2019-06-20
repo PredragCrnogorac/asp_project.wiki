@@ -68,7 +68,9 @@ Project is separated in 5 sub projects.
    public class EFInsertRentCommand : BaseEFCommand, IInsertRentCommand
 	{
 		readonly IEmailSender _emailSender;
+
 		public EFInsertRentCommand(AIContext context, IEmailSender emailSender) : base(context)
+
 		{
 			_emailSender = emailSender;
 		}
