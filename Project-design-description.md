@@ -41,6 +41,7 @@ Project is separated in 5 sub projects.
 	{
 
 	}
+
    Base interface:
 
    public interface ICommand<TRequest, TResult>
@@ -61,7 +62,7 @@ Project is separated in 5 sub projects.
 
 		{
                    //… logic
-		}
+                }
    }
    
    Email sending in our API with singleton.
@@ -70,21 +71,26 @@ Project is separated in 5 sub projects.
 
 
    Usage of email in our commands.
-
    public class EFInsertRentCommand : BaseEFCommand, IInsertRentCommand
 	{
 		readonly IEmailSender _emailSender;
+
 		public EFInsertRentCommand(AIContext context, IEmailSender emailSender) : base(context)
+
 		{
 			_emailSender = emailSender;
 		}
                 //… some code
-                _emailSender.Body = "...";
-                _emailSender.Subject = "...";
-	        _emailSender.ToEmail = rent.Email;
-                _emailSender.Send();
-                //… some code
 
+                _emailSender.Body = "...";
+
+                _emailSender.Subject = "...";
+
+	        _emailSender.ToEmail = rent.Email;
+
+		_emailSender.Send();
+
+                //… some code
    In our project email is sent when new Rent is made, to inform customer that his reservation is made. When vehicle is
    picked up and when it's returned, customer is informed about it via email also.
    
