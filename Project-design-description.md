@@ -98,7 +98,8 @@ Project is separated in 5 sub projects.
    picked up and when it's returned, customer is informed about it via email also.
    
    //… more information will added soon, and information will be updated.
-
+   
+   C:\Users\Shomy\Desktop\asp.svg
    
    
 
